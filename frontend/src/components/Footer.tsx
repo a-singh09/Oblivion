@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
                     </p>
                 </div>
 
-                <div style={{ display: 'flex', gap: '4rem' }}>
+                <div className="footer-links-container" style={{ display: 'flex', gap: '4rem' }}>
                     <div>
                         <h4 className="mono text-dim" style={{ fontSize: '0.8rem', letterSpacing: '1px' }}>PROTOCOL</h4>
                         <ul style={{ listStyle: 'none', padding: 0 }}>

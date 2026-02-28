@@ -49,7 +49,7 @@ const Stats: React.FC = () => {
                     Network State: Compact Contract
                 </h2>
 
-                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '3rem', margin: '4rem 0' }}>
+                <div className="stats-container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '3rem', margin: '4rem 0' }}>
 
                     <div style={{ textAlign: 'center' }}>
                         <div className="gradient-text" style={{ fontSize: 'clamp(3rem, 5vw, 4.5rem)', fontFamily: 'var(--font-mono)', fontWeight: 'bold', lineHeight: 1 }}>
@@ -58,7 +58,7 @@ const Stats: React.FC = () => {
                         <div className="text-dim mono mt-2" style={{ fontSize: '0.9rem' }}>Deletions Verified (WAL LSN)</div>
                     </div>
 
-                    <div style={{ width: '1px', background: 'radial-gradient(circle, var(--accent-emerald) 0%, transparent 100%)', opacity: 0.3, alignSelf: 'stretch' }}></div>
+                    <div className="stats-separator" style={{ width: '1px', background: 'radial-gradient(circle, var(--accent-emerald) 0%, transparent 100%)', opacity: 0.3, alignSelf: 'stretch' }}></div>
 
                     <div style={{ textAlign: 'center' }}>
                         <div className="gradient-text glow" style={{ fontSize: 'clamp(3rem, 5vw, 4.5rem)', fontFamily: 'var(--font-mono)', fontWeight: 'bold', lineHeight: 1 }}>
@@ -67,7 +67,7 @@ const Stats: React.FC = () => {
                         <div className="text-dim mono mt-2" style={{ fontSize: '0.9rem' }}>Personal Data Stored On-Chain</div>
                     </div>
 
-                    <div style={{ width: '1px', background: 'radial-gradient(circle, var(--accent-emerald) 0%, transparent 100%)', opacity: 0.3, alignSelf: 'stretch' }}></div>
+                    <div className="stats-separator" style={{ width: '1px', background: 'radial-gradient(circle, var(--accent-emerald) 0%, transparent 100%)', opacity: 0.3, alignSelf: 'stretch' }}></div>
 
                     <div style={{ textAlign: 'center' }}>
                         <div style={{ fontSize: 'clamp(3rem, 5vw, 4.5rem)', fontFamily: 'var(--font-mono)', fontWeight: 'bold', lineHeight: 1, color: '#fcfcfc' }}>

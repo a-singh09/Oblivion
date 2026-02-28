@@ -73,7 +73,7 @@ const FinalCTA: React.FC = () => {
                     Integrate Oblivion Protocol today and eliminate GDPR deletion compliance risks forever.
                 </p>
 
-                <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+                <div className="button-container" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                     <button className="button button-primary" style={{ padding: '1.2rem 3rem', fontSize: '1rem' }}>
                         Start Building
                     </button>

@@ -87,7 +87,7 @@ const Hero: React.FC = () => {
                         Oblivion Protocol generates mathematically verifiable, tamper-proof evidence that a specific personal data record was <span style={{ color: 'var(--text-main)' }}>permanently erased</span>. Replaces trust with math.
                     </p>
 
-                    <div ref={ctaRef} style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+                    <div ref={ctaRef} className="button-container" style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                         <button className="button button-primary">
                             Read Docs <ArrowRight size={18} style={{ marginLeft: '8px' }} />
                         </button>

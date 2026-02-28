@@ -54,7 +54,7 @@ const Features: React.FC = () => {
     return (
         <section className="section" id="features">
             <div className="container">
-                <h2 className="text-center mb-8" style={{ fontSize: '3rem', marginBottom: '4rem' }}>
+                <h2 className="text-center mb-8" style={{ fontSize: 'clamp(2rem, 8vw, 3rem)', marginBottom: '4rem' }}>
                     Uncompromising <span className="gradient-text">Architecture.</span>
                 </h2>
 

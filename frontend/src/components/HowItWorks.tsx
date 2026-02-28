@@ -5,13 +5,13 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const CodeBlock = ({ code }: { code: string, language: string }) => (
-    <div style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '8px', padding: '1.5rem', textAlign: 'left', marginTop: '1.5rem' }}>
+    <div className="code-block-container" style={{ background: '#0a0a0a', border: '1px solid #1a1a1a', borderRadius: '8px', padding: '1.5rem', textAlign: 'left', marginTop: '1.5rem', overflowX: 'auto' }}>
         <div style={{ display: 'flex', gap: '8px', marginBottom: '1rem' }}>
             <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ff5f56' }}></div>
             <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ffbd2e' }}></div>
             <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#27c93f' }}></div>
         </div>
-        <pre style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: '0.85rem', color: '#a0a0a0', overflowX: 'auto' }}>
+        <pre className="how-it-works-code" style={{ margin: 0, fontFamily: 'var(--font-mono)', fontSize: '0.85rem', color: '#a0a0a0', overflowX: 'auto' }}>
             <code>{code}</code>
         </pre>
     </div>
@@ -67,7 +67,7 @@ const HowItWorks: React.FC = () => {
 
                 <div className="steps-container" style={{ position: 'relative', display: 'flex', flexDirection: 'column', gap: '4rem', maxWidth: '800px', margin: '0 auto' }}>
 
-                    <div style={{ position: 'absolute', left: '24px', top: '0', bottom: '0', width: '2px', background: '#111', zIndex: 0 }}>
+                    <div className="timeline-line-container" style={{ position: 'absolute', left: '24px', top: '0', bottom: '0', width: '2px', background: '#111', zIndex: 0 }}>
                         <div className="timeline-line" style={{ width: '100%', background: 'linear-gradient(to bottom, var(--accent-emerald), var(--accent-teal))', filter: 'drop-shadow(0 0 5px var(--accent-emerald))' }}></div>
                     </div>
 
@@ -103,10 +103,10 @@ await db.query(
                         }
                     ].map((step, idx) => (
                         <div key={idx} className="step-card" style={{ display: 'flex', gap: '2rem', position: 'relative', zIndex: 1 }}>
-                            <div style={{ width: '50px', height: '50px', borderRadius: '50%', background: '#000', border: '2px solid var(--accent-emerald)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-mono)', fontWeight: 'bold', flexShrink: 0, zIndex: 2, boxShadow: '0 0 15px rgba(0,255,136,0.3)' }}>
+                            <div className="step-circle" style={{ width: '50px', height: '50px', borderRadius: '50%', background: '#000', border: '2px solid var(--accent-emerald)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-mono)', fontWeight: 'bold', flexShrink: 0, zIndex: 2, boxShadow: '0 0 15px rgba(0,255,136,0.3)' }}>
                                 {idx + 1}
                             </div>
-                            <div style={{ flex: 1, paddingTop: '0.5rem' }}>
+                            <div className="step-content" style={{ flex: 1, minWidth: 0, paddingTop: '0.5rem' }}>
                                 <h3 style={{ fontSize: '1.8rem', marginBottom: '0.5rem' }}>{step.title}</h3>
                                 <p className="text-dim mono" style={{ fontSize: '0.95rem' }}>{step.desc}</p>
                                 <CodeBlock code={step.code} language="javascript" />
